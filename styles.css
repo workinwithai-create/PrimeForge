@@ -1,0 +1,23 @@
+body { font-family: system-ui, -apple-system, sans-serif; background: #0a0a12; color: #eee; margin: 0; padding: 16px; }
+#tap-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 1.6em; cursor: pointer; z-index: 100; text-align: center; }
+#tap-overlay small { font-size: 0.5em; margin-top: 12px; opacity: 0.7; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+h1 { margin: 0; font-size: 1.8em; background: linear-gradient(90deg, #6cf, #f6c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+#status { font-size: 0.9em; color: #aaa; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; background: #111; padding: 12px; border-radius: 8px; }
+label { display: flex; align-items: center; gap: 6px; font-size: 0.9em; }
+input, select, button { padding: 6px 10px; background: #222; color: #eee; border: 1px solid #444; border-radius: 4px; }
+button { cursor: pointer; background: #1a3; color: white; border: none; }
+button:hover { background: #2b4; }
+button.secondary { background: #333; }
+#playhead-wrap { height: 6px; background: #222; border-radius: 3px; margin: 8px 0 16px; position: relative; overflow: hidden; }
+#playhead { position: absolute; top: 0; left: 0; height: 100%; width: 2px; background: #0f0; }
+.chair { margin: 12px 0; padding: 12px; background: #111; border-radius: 6px; }
+.chair-header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; font-size: 0.9em; }
+.steps { display: flex; flex-wrap: wrap; gap: 3px; }
+.step { width: 28px; height: 28px; background: #222; border-radius: 3px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 0.7em; color: #888; }
+.step.on { background: #4af; color: white; }
+.step.current { outline: 2px solid #0f0; }
+.gain, .pan { width: 80px; }
+#punch { margin-top: 20px; font-size: 0.85em; color: #888; text-align: center; }
+.missing { color: #f66; font-weight: bold; }
